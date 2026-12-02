@@ -1,0 +1,21 @@
+{
+ "corpus": "ch/graubunden/ilanz-glion/acts",
+ "path": "switzerland/graubunden/ilanz-glion/acts",
+ "acts": 62,
+ "future_branch": "zukunft",
+ "publisher": "Gemeinde Ilanz/Glion, RIG (ilanz-glion.tlex.ch)",
+ "name": "Ilanz/Glion (city)",
+ "code": "CH-GR-ILANZ-GLION",
+ "language": "de",
+ "coverage": "62 acts, 88 dated versions from 2013-05-01 to 2026-10-01",
+ "history": "in-force",
+ "history_from": "2013-05-01",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Gemeinde Ilanz/Glion, RIG (ilanz-glion.tlex.ch).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
+ }
+}
