@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Ilanz Glion: systematic collection (ilanz-glion.tlex.ch) · `switzerland/graubunden/ilanz-glion/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-01 06:27 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-02 06:03 UTC**.
 - Acts held here: 62; current at the source: 62; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 10 of the 62 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 0 (—); with no reason: 0.
+- Not published: 1 (in force later: 1); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).

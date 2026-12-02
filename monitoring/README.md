@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Ilanz Glion: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-01 06:27 UTC, Ilanz Glion: Systematische Sammlung (ilanz-glion.tlex.ch): 18 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-02 06:03 UTC, Ilanz Glion: Systematische Sammlung (ilanz-glion.tlex.ch): 18 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 1 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Ilanz Glion: Systematische Sammlung (ilanz-glion.tlex.ch)](https://ilanz-glion.tlex.ch/) | `<act>/` | täglich | 2026-12-01 06:27 UTC | keine Änderung | beobachtet |
+| [Ilanz Glion: Systematische Sammlung (ilanz-glion.tlex.ch)](https://ilanz-glion.tlex.ch/) | `<act>/` | täglich | 2026-12-02 06:03 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 06:03](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261202t060302z) | lexwork-ilanz-glion-city | 18 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-01 06:27](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261201t062717z) | lexwork-ilanz-glion-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-30 06:24](checks/2026-11.md#ch-lexwork-ilanz-glion-city-20261130t062421z) | lexwork-ilanz-glion-city | 22 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-29 06:11](checks/2026-11.md#ch-lexwork-ilanz-glion-city-20261129t061150z) | lexwork-ilanz-glion-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
