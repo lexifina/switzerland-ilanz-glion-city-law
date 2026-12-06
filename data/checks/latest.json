@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:23:25Z",
+ "generated": "2026-12-06T06:33:01Z",
  "latest": {
   "lexwork-ilanz-glion-city|switzerland/graubunden/ilanz-glion/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 9,
+    "checked": 10,
     "current": 62,
     "gone": 0,
     "held": 62,
@@ -23,11 +23,11 @@
     "repo": 62,
     "source_in_scope": 62
    },
-   "check_id": "ch-lexwork-ilanz-glion-city-20261205T055622Z",
+   "check_id": "ch-lexwork-ilanz-glion-city-20261206T060614Z",
    "commits": null,
    "corpus": "switzerland/graubunden/ilanz-glion/acts",
    "error": null,
-   "finished": "2026-12-05T05:56:44Z",
+   "finished": "2026-12-06T06:06:38Z",
    "flags": [
     {
      "detail": "1 of 16 texts differ from the source",
@@ -35,14 +35,14 @@
     }
    ],
    "gap": 0,
-   "note": "ilanz-glion.tlex.ch: index of 62 acts (62 in force); held 62; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 9 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "note": "ilanz-glion.tlex.ch: index of 62 acts (62 in force); held 62; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 10 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 17,
+   "requests": 18,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "62 entries, 62 in force (ilanz-glion.tlex.ch)",
    "source": "lexwork-ilanz-glion-city",
-   "started": "2026-12-05T05:56:22Z",
+   "started": "2026-12-06T06:06:14Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -70,11 +70,11 @@
      "73.21 (73-21-wasserversorgungsverordnung-wvv): 2017-01-01"
     ],
     "held": 62,
-    "method": "each act compared this check (9 of 62: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from ilanz-glion.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (10 of 62: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from ilanz-glion.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 9,
+    "swept": 10,
     "versions_checked": 16,
     "versions_differ": 1
    }
