@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:32:29Z",
+ "generated": "2026-12-09T16:23:30Z",
  "latest": {
   "lexwork-ilanz-glion-city|switzerland/graubunden/ilanz-glion/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 62,
     "source_in_scope": 62
    },
-   "check_id": "ch-lexwork-ilanz-glion-city-20261208T060226Z",
+   "check_id": "ch-lexwork-ilanz-glion-city-20261209T155730Z",
    "commits": null,
    "corpus": "switzerland/graubunden/ilanz-glion/acts",
    "error": null,
-   "finished": "2026-12-08T06:02:48Z",
+   "finished": "2026-12-09T15:57:52Z",
    "flags": [
     {
-     "detail": "1 of 23 texts differ from the source",
+     "detail": "1 of 21 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 0,
+   "gap": 1,
    "note": "ilanz-glion.tlex.ch: index of 62 acts (62 in force); held 62; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 10 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "62 entries, 62 in force (ilanz-glion.tlex.ch)",
    "source": "lexwork-ilanz-glion-city",
-   "started": "2026-12-08T06:02:26Z",
+   "started": "2026-12-09T15:57:30Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 10,
-    "versions_checked": 23,
+    "versions_checked": 21,
     "versions_differ": 1
    }
   }
