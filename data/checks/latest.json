@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:23:30Z",
+ "generated": "2026-12-10T00:54:40Z",
  "latest": {
   "lexwork-ilanz-glion-city|switzerland/graubunden/ilanz-glion/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 62,
     "source_in_scope": 62
    },
-   "check_id": "ch-lexwork-ilanz-glion-city-20261209T155730Z",
+   "check_id": "ch-lexwork-ilanz-glion-city-20261210T002547Z",
    "commits": null,
    "corpus": "switzerland/graubunden/ilanz-glion/acts",
    "error": null,
-   "finished": "2026-12-09T15:57:52Z",
+   "finished": "2026-12-10T00:26:10Z",
    "flags": [
     {
-     "detail": "1 of 21 texts differ from the source",
+     "detail": "1 of 23 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "62 entries, 62 in force (ilanz-glion.tlex.ch)",
    "source": "lexwork-ilanz-glion-city",
-   "started": "2026-12-09T15:57:30Z",
+   "started": "2026-12-10T00:25:47Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 10,
-    "versions_checked": 21,
+    "versions_checked": 23,
     "versions_differ": 1
    }
   }
