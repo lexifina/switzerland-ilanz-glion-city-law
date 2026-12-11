@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Ilanz Glion: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:26 UTC, Ilanz Glion: Systematische Sammlung (ilanz-glion.tlex.ch): 18 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 1 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-11 15:06 UTC, Ilanz Glion: Systematische Sammlung (ilanz-glion.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Ilanz Glion: Systematische Sammlung (ilanz-glion.tlex.ch)](https://ilanz-glion.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:26 UTC | keine Änderung | beobachtet |
+| [Ilanz Glion: Systematische Sammlung (ilanz-glion.tlex.ch)](https://ilanz-glion.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:26 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261211t150637z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:06](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261211t140651z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:06](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261211t130657z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:07](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261211t120720z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:21](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261211t112142z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:06](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261211t100645z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:06](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261211t090645z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261211t052916z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:25](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261210t002547z) | lexwork-ilanz-glion-city | 18 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-09 15:57](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261209t155730z) | lexwork-ilanz-glion-city | 18 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-08 06:02](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261208t060226z) | lexwork-ilanz-glion-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
