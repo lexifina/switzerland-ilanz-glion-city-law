@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ilanz Glion only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:07 UTC, Ilanz Glion: systematic collection (ilanz-glion.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:24 UTC, Ilanz Glion: systematic collection (ilanz-glion.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261226t212453z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261223t080933z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261223t052010z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261222t150713z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261222t140951z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261222t130929z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,9 +125,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 06:11](checks/2026-11.md#ch-lexwork-ilanz-glion-city-20261129t061150z) | lexwork-ilanz-glion-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-11-28 06:19](checks/2026-11.md#ch-lexwork-ilanz-glion-city-20261128t061909z) | lexwork-ilanz-glion-city | 27 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-11-27 06:28](checks/2026-11.md#ch-lexwork-ilanz-glion-city-20261127t062802z) | lexwork-ilanz-glion-city | 27 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 06:31](checks/2026-11.md#ch-lexwork-ilanz-glion-city-20261126t063100z) | lexwork-ilanz-glion-city | 31 | 0 | 0 | 0 | 1 (0) | no change | — |
-| [2026-11-25 07:02](checks/2026-11.md#ch-lexwork-ilanz-glion-city-20261125t070239z) | lexwork-ilanz-glion-city | 23 | 0 | 0 | 0 | 1 (0) | no change | — |
-| [2026-11-24 12:08](checks/2026-11.md#ch-lexwork-ilanz-glion-city-20261124t120803z) | lexwork-ilanz-glion-city | 26 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
