@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-26T21:27:23Z",
+ "generated": "2026-12-29T15:09:25Z",
  "latest": {
   "lexwork-ilanz-glion-city|switzerland/graubunden/ilanz-glion/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-ilanz-glion-city-20261226T212453Z",
+   "check_id": "ch-lexwork-ilanz-glion-city-20261229T150652Z",
    "commits": null,
    "corpus": "switzerland/graubunden/ilanz-glion/acts",
    "error": "RuntimeError: switzerland-ilanz-glion-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-26T21:24:55Z",
+   "finished": "2026-12-29T15:06:54Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-ilanz-glion-city",
-   "started": "2026-12-26T21:24:53Z",
+   "started": "2026-12-29T15:06:52Z",
    "unexplained": 0,
    "verify": null
   }
