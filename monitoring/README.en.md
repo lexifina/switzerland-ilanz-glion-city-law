@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ilanz Glion only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:06 UTC, Ilanz Glion: systematic collection (ilanz-glion.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:07 UTC, Ilanz Glion: systematic collection (ilanz-glion.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270102t150705z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270102t140710z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270102t130651z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:08](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270102t120841z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270102t110627z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270102t100630z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270102t080748z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270102t050029z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270101t140821z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270101t130727z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270101t120713z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270101t110713z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270101t100713z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270101t090719z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270101t080715z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-ilanz-glion-city-20270101t051936z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:09](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261231t110927z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261231t051700z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261229t150652z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261229t140705z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261229t130704z) | lexwork-ilanz-glion-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 06:06](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261206t060614z) | lexwork-ilanz-glion-city | 18 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-05 05:56](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261205t055622z) | lexwork-ilanz-glion-city | 17 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-04 05:58](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261204t055848z) | lexwork-ilanz-glion-city | 18 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-12-03 05:57](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261203t055734z) | lexwork-ilanz-glion-city | 18 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
-| [2026-12-02 06:03](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261202t060302z) | lexwork-ilanz-glion-city | 18 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
-| [2026-12-01 06:27](checks/2026-12.md#ch-lexwork-ilanz-glion-city-20261201t062717z) | lexwork-ilanz-glion-city | 18 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-30 06:24](checks/2026-11.md#ch-lexwork-ilanz-glion-city-20261130t062421z) | lexwork-ilanz-glion-city | 22 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
